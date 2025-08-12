@@ -46,7 +46,7 @@ const Hero = () => {
               </h1>
               
               <div className="text-xl lg:text-2xl text-muted-foreground font-medium">
-                Web3, AI & No-Code Explorer ✨
+                AI & Machine Learning Specialist | Full-Stack Developer
               </div>
               
               <p className="text-lg text-muted-foreground max-w-2xl leading-relaxed">
@@ -67,16 +67,8 @@ const Hero = () => {
                 View My Work
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </a>
-              <a 
-                href="#contact"
-                onClick={(e) => handleSmoothScroll(e, 'contact')}
-                className="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-input bg-background hover:bg-accent hover:text-accent-foreground hero-secondary h-11 px-8 py-2"
-                aria-label="Schedule a call or meeting"
-              >
-                📅 Schedule Call
-              </a>
-              <a 
-                href="https://docs.google.com/document/d/1uTQTi5FA9vgfic3AYAPCF8Y_DRASv8x2wmrKoowYHqA/edit?tab=t.0#heading=h.tm9q5ng275su"
+<a 
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-11 px-8 py-2"
@@ -89,7 +81,7 @@ const Hero = () => {
             {/* Social Links */}
             <div className="flex items-center space-x-6">
               <a 
-                href="https://github.com/usmanimran-dev" 
+                href="https://github.com/samibaig17" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-lg bg-card/50 hover:bg-card text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110"
@@ -98,7 +90,7 @@ const Hero = () => {
                 <Github className="h-6 w-6" />
               </a>
               <a 
-                href="https://www.linkedin.com/in/muhammad-osman-037aa0302/" 
+                href="https://www.linkedin.com/in/mirza-sami-baig-96325572/" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-lg bg-card/50 hover:bg-card text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110"
@@ -113,7 +105,7 @@ const Hero = () => {
           <div className={`hidden lg:block ${isVisible ? 'fade-in' : 'opacity-0'}`} style={{ animationDelay: '0.3s' }}>
             <div className="grid grid-cols-2 gap-6">
               <div className="project-card p-6 text-center">
-                <div className="text-3xl font-bold text-gradient-primary mb-2">12+</div>
+                <div className="text-3xl font-bold text-gradient-primary mb-2">15+</div>
                 <div className="text-sm text-muted-foreground">Projects Built</div>
               </div>
               <div className="project-card p-6 text-center">

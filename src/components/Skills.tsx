@@ -6,30 +6,28 @@ const Skills = () => {
 
   const skillCategories = [
     { id: "all", label: "All Skills", emoji: "🔥" },
-    { id: "web3", label: "Web3", emoji: "⛓️" },
     { id: "ai", label: "AI/ML", emoji: "🤖" },
+    { id: "mlops", label: "MLOps", emoji: "⚙️" },
     { id: "frontend", label: "Frontend", emoji: "🎨" },
-    { id: "backend", label: "Backend", emoji: "⚙️" },
-    { id: "nocode", label: "No-Code", emoji: "🚀" }
+    { id: "backend", label: "Backend", emoji: "💻" }
   ];
 
   const skills = [
-    { name: "Web3", category: "web3", level: "Expert", emoji: "⛓️" },
-    { name: "Solana", category: "web3", level: "Advanced", emoji: "🔷" },
-    { name: "Rust", category: "web3", level: "Advanced", emoji: "🦀" },
-    { name: "Anchor", category: "web3", level: "Advanced", emoji: "⚓" },
-    { name: "Bubble.io", category: "nocode", level: "Expert", emoji: "🫧" },
-    { name: "AI Agents", category: "ai", level: "Advanced", emoji: "🤖" },
-    { name: "n8n", category: "nocode", level: "Advanced", emoji: "🔗" },
-    { name: "Python", category: "backend", level: "Expert", emoji: "🐍" },
-    { name: "JavaScript", category: "frontend", level: "Expert", emoji: "💛" },
-    { name: "Next.js", category: "frontend", level: "Expert", emoji: "▲" },
+    { name: "Python", category: "ai", level: "Expert", emoji: "🐍" },
+    { name: "TensorFlow", category: "ai", level: "Advanced", emoji: "🧠" },
+    { name: "PyTorch", category: "ai", level: "Advanced", emoji: "🔥" },
+    { name: "LLMs", category: "ai", level: "Expert", emoji: "🤖" },
+    { name: "Computer Vision", category: "ai", level: "Advanced", emoji: "👁️" },
+    { name: "NLP", category: "ai", level: "Advanced", emoji: "💬" },
+    { name: "MLflow", category: "mlops", level: "Advanced", emoji: "📦" },
+    { name: "Docker", category: "mlops", level: "Expert", emoji: "🐳" },
+    { name: "Kubernetes", category: "mlops", level: "Advanced", emoji: "☸️" },
+    { name: "AWS SageMaker", category: "mlops", level: "Advanced", emoji: "☁️" },
     { name: "React", category: "frontend", level: "Expert", emoji: "⚛️" },
-    { name: "Supabase", category: "backend", level: "Advanced", emoji: "💚" },
-    { name: "Firebase", category: "backend", level: "Advanced", emoji: "🔥" },
+    { name: "Next.js", category: "frontend", level: "Expert", emoji: "▲" },
+    { name: "TypeScript", category: "frontend", level: "Expert", emoji: "🔷" },
     { name: "Node.js", category: "backend", level: "Expert", emoji: "💚" },
-    { name: "SQL", category: "backend", level: "Advanced", emoji: "📊" },
-    { name: "NoSQL", category: "backend", level: "Advanced", emoji: "🗃️" }
+    { name: "FastAPI", category: "backend", level: "Expert", emoji: "🚀" }
   ];
 
   const filteredSkills = activeCategory === "all" 
@@ -53,7 +51,7 @@ const Skills = () => {
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             A comprehensive toolkit for building modern, scalable applications 
-            across web3, AI, and traditional web technologies.
+            with expertise in AI/ML and full-stack development.
           </p>
         </div>
 
@@ -97,7 +95,7 @@ const Skills = () => {
             <div className="text-3xl mb-4">🎯</div>
             <h3 className="text-xl font-semibold mb-2">Specialized Focus</h3>
             <p className="text-muted-foreground">
-              Deep expertise in emerging technologies like Web3 and AI integration
+              Deep expertise in AI/ML, MLOps, and scalable system design
             </p>
           </div>
           <div className="experience-card p-6 text-center">

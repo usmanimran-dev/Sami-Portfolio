@@ -18,6 +18,7 @@ import linkedinImg from '../assets/linkedin.png';
 import totkyImg from '../assets/totky.png';
 import cocoImg from '../assets/coco.png'; 
 import videon8nImg from '../assets/videon8n.png';
+import githubImg from '../assets/github.png';
 
 
 
@@ -27,11 +28,11 @@ const Projects = () => {
   const [activeFilter, setActiveFilter] = useState("all");
 
   const filters = [
-    { id: "all", label: "All Projects", count: 13 },
-    { id: "web3", label: "Web3", count: 4 },
-    { id: "ai", label: "AI/ML", count: 4 },
-    { id: "shopify-wordpress", label: "Shopify and Wordpress", count: 6 },
-    { id: "nocode", label: "No-Code", count: 4 }
+    { id: "all", label: "All Projects", count: 21 },
+    { id: "ai-automation", label: "AI & Automation", count: 5 },
+    { id: "web-mobile", label: "Web & Mobile", count: 7 },
+    { id: "ecommerce", label: "E-commerce & Shopify", count: 5 },
+    { id: "nocode", label: "No-Code Solutions", count: 4 }
   ];
 
   const projects = [
@@ -55,29 +56,49 @@ const Projects = () => {
       link: "https://vimeo.com/1107894672?share=copy#t=0"
     },
     {
-      id: 999,
-      title: "BECM – Blockchain Enabled Collectible Marketplace on Solana",
-      description: "BECM is a decentralized NFT marketplace on Solana that lets users mint, trade, and explore digital collectibles with full on-chain metadata and real-time Phantom Wallet integration. It delivers a fast, low-cost Web3 experience using tools like Arweave/IPFS and Metaplex for a fully decentralized ecosystem.",
-      image: solanaImg, // fallback image
-      category: "web3",
+      id: 11,
+      title: "Solana CRUD dApp – Journal App Powered by Anchor Framework",
+      description: "A decentralized journal app built on Solana using the Anchor framework. Users can create, view, update, and delete journal entries directly on-chain. It features Phantom wallet integration, a React frontend, and ensures secure, transparent data storage.",
+      image: solanaImg,
+      category: "blockchain",
       tags: [
         "Solana",
-        "Rust",
         "Anchor",
-        "NFT",
-        "Metaplex",
-        "Arweave",
-        "IPFS",
-        "spl-token",
+        "Rust",
+        "SPL",
+        "Smart Contracts",
+        "React.js",
         "Phantom Wallet",
-        "Solana Wallet Adapter",
-        "Web3",
-        "Solscan",
-        "Explorer Integration"
+        "CRUD",
+        "Blockchain",
+        "dApp",
+        "State Management"
       ],
       featured: true,
-      link: "https://github.com/usmanimran-dev/Master",
-      github: "https://github.com/usmanimran-dev/Master",   
+      link: "https://github.com/samibaig17/solana-journal-dapp",
+      github: "https://github.com/samibaig17/solana-journal-dapp"
+    },
+    {
+      id: 7,
+      title: "Web3 Voting dApp - On-Chain Polling System",
+      description: "A decentralized voting application built with Solana and Anchor. Users can create proposals, vote securely via Phantom wallet, and view live results—all stored transparently on-chain with a modern React UI.",
+      image: solanaImg,
+      category: "blockchain",
+      tags: ["Solana", "Web3", "Voting", "Blockchain", "dApp", "React"],
+      featured: true,
+      link: "https://github.com/samibaig17/web3-voting-dapp",
+      github: "https://github.com/samibaig17/web3-voting-dapp"
+    },
+    {
+      id: 13,
+      title: "Solana Token Creation CLI Tool",
+      description: "A command-line interface tool for creating and managing custom tokens on the Solana blockchain. Simplifies the process of token creation, minting, and distribution with a simple, user-friendly interface.",
+      image: solanaImg,
+      category: "blockchain",
+      tags: ["Solana", "CLI", "Token Creation", "Blockchain", "Rust"],
+      featured: false,
+      link: "https://github.com/samibaig17/solana-token-cli",
+      github: "https://github.com/samibaig17/solana-token-cli"
     },
     {
       id: -2,
@@ -102,27 +123,7 @@ const Projects = () => {
       github: undefined
     },
 
-    {
-      id: 999,
-      title: "Professional Networking Platform (LinkedIn Clone) – Built with Bubble.io",
-      description: "A feature-rich LinkedIn-style web app developed using Bubble.io, enabling users to create profiles, connect with professionals, post updates, apply for jobs, and message in real-time. The platform includes dynamic user feeds, job listings, and role-based dashboards — all built without code, showcasing Bubble’s full-stack capabilities.",
-      image: linkedinImg, // Placeholder image
-      category: "nocode",
-      tags: [
-        "Bubble.io",
-        "No-Code",
-        "Professional Networking",
-        "Real-Time Messaging",
-        "Job Listings",
-        "User Feeds",
-        "Role-Based Dashboards",
-        "Full-Stack"
-      ],
-      featured: true,
-      link: "https://bubble.io/page?id=linkedin-16318&tab=Design&name=index", // Live demo link
-      github: undefined // Not applicable for Bubble.io projects
-    },
-    
+
     {
       id: 1,
       title: "Dawood Super Store",
@@ -216,29 +217,6 @@ const Projects = () => {
       link: "https://libaasbyrm.myshopify.com/"
     },
     {
-      id: 11,
-      title: "Solana CRUD dApp – Journal App Powered by Anchor Framework",
-      description: "A decentralized journal app built on Solana using the Anchor framework. Users can create, view, update, and delete journal entries directly on-chain. It features Phantom wallet integration, a React frontend, and ensures secure, transparent data storage.",
-      image: solanaImg,
-      category: "web3",
-      tags: [
-        "Solana",
-        "Anchor",
-        "Rust",
-        "SPL",
-        "Smart Contracts",
-        "React.js",
-        "Phantom Wallet",
-        "CRUD",
-        "Blockchain",
-        "dApp",
-        "State Management"
-      ],
-      featured: true,
-      link: "https://github.com/usmanimran-dev/CRUD-Dapp-Project-Solana",
-      github: "https://github.com/usmanimran-dev/CRUD-Dapp-Project-Solana"
-    },
-    {
       id: 3,
       title: "Yelo",
       description: "Pakistan’s Local Business Discovery & Review Platform (Built on Bubble.io)",
@@ -278,35 +256,91 @@ const Projects = () => {
       featured: true,
       link: "https://demo-app-63324.bubbleapps.io/version-test/?&v=projects"
     },
-    {
-      id: 7,
-      title: "Web3 Voting dApp-On-Chain Polling System",
-      description: "A decentralized voting application built with Solana and Anchor. Users can create proposals, vote securely via Phantom wallet, and view live results—all stored transparently on-chain with a modern React UI.",
-      image:  solanaImg,
-      category: "web3",
-      tags: ["Solana", "Web3", "Voting"],
-      featured: true,
-      link: "https://github.com/usmanimran-dev/voting-dapp-3",
-      github: "https://github.com/usmanimran-dev/voting-dapp-3"
-    },
+
     {
       id: 8,
-      title: "Open AI Chat Bot",
-      description: "Conversational AI Chat Bot for instant support",
+      title: "OpenAI Chat Bot",
+      description: "A conversational AI chatbot built with OpenAI's API, providing instant support and answering user queries with natural language processing. Features include context-aware responses, conversation history, and easy integration with various platforms.",
       image: chatImg,
       category: "ai",
-      tags: ["OpenAI", "Chatbot"],
+      tags: ["OpenAI", "Chatbot", "AI", "Natural Language Processing", "API Integration"],
       featured: true,
-      link: "https://bubble.io/page?id=open-ai-chatbot-92290&tab=Design&name=index",
+      link: "https://bubble.io/page?id=open-ai-chatbot-92290&tab=Design&name=index"
     },
-    
+    {
+      id: 'student-baithak',
+      title: 'Student Baithak App',
+      description: 'Empowering International students with resources & facilities like LunchBox Service, H1-B Service, Visa Help and Housing.',
+      image: 'https://img.icons8.com/color/96/000000/student-center.png',
+      category: 'mobile',
+      tags: ['React Native', 'Supabase', 'Stripe', 'Mobile App'],
+      featured: true,
+      link: '#'
+    },
+    {
+      id: 'plate-beacon',
+      title: 'Plate Beacon',
+      description: 'A platform associated with Northeastern Illinois University for campus services and resources.',
+      image: githubImg,
+      category: 'web',
+      tags: ['Git', 'Web Development'],
+      featured: false,
+      link: 'https://github.com/Festus1440/platebeacon_app',
+      github: 'https://github.com/Festus1440/platebeacon_app'
+    },
+    {
+      id: 'cnc-calculator',
+      title: 'CNC Price Calculator',
+      description: 'A tool that calculates the total cost required for CNC machining jobs.',
+      image: 'https://img.icons8.com/color/96/000000/calculator--v1.png',
+      category: 'tools',
+      tags: ['Python', 'Tool'],
+      featured: false,
+      link: '#'
+    },
+    {
+      id: 'mongal-signal',
+      title: 'Mongal (Signal Clone)',
+      description: 'A secure messaging app built with React Native, Expo, and Firebase. Features include login/signup, chat screens, and profile pictures.',
+      image: githubImg,
+      category: 'mobile',
+      tags: ['React Native', 'Expo', 'Firebase', 'Mobile App'],
+      featured: true,
+      link: 'https://mongal-bbc6e.web.app/',
+      github: 'https://github.com/samibaig17/Mongal-Signal-Clone'
+    },
+    {
+      id: 'linkedin-react',
+      title: 'LinkedIn Clone (React/Redux)',
+      description: 'A full-stack LinkedIn clone built with React.js, Redux, and Firebase. Features include user authentication, post creation, real-time updates, and responsive design that works across all devices.',
+      image: linkedinImg,
+      category: 'web',
+      tags: ['React', 'Redux', 'Firebase', 'Firestore', 'Authentication', 'Responsive Design'],
+      featured: true,
+      link: 'https://linkedin-c259f.web.app/',
+      github: 'https://github.com/samibaig17/linkedin-clone'
+    },
+    {
+      id: 'linkedin-bubble',
+      title: 'Professional Networking Platform (LinkedIn Clone)',
+      description: 'A feature-rich LinkedIn-style web app developed using Bubble.io, enabling users to create profiles, connect with professionals, post updates, apply for jobs, and message in real-time. The platform includes dynamic user feeds, job listings, and role-based dashboards — all built without code.',
+      image: linkedinImg,
+      category: 'nocode',
+      tags: ['Bubble.io', 'No-Code', 'Professional Networking', 'Real-Time Messaging', 'Job Listings', 'User Feeds', 'Role-Based Dashboards'],
+      featured: true,
+      link: 'https://bubble.io/page?id=linkedin-16318&tab=Design&name=index'
+    }
   ];
 
   const filteredProjects = activeFilter === "all"
     ? projects
-    : activeFilter === "shopify-wordpress"
-      ? projects.filter(project => project.category === "shopify" || project.category === "wordpress")
-      : projects.filter(project => project.category === activeFilter);
+    : activeFilter === "ai-automation"
+      ? projects.filter(project => project.category === "ai")
+      : activeFilter === "web-mobile"
+        ? projects.filter(project => ["web", "mobile", "blockchain"].includes(project.category))
+        : activeFilter === "ecommerce"
+          ? projects.filter(project => project.category === "shopify")
+          : projects.filter(project => ["nocode", "tools"].includes(project.category));
 
   return (
     <section id="projects" className="py-20 bg-background">
@@ -432,7 +466,7 @@ const Projects = () => {
           <Button 
             className="hero-button" 
             size="lg"
-            onClick={() => window.open('https://github.com/usmanimran-dev', '_blank')}
+            onClick={() => window.open('https://github.com/samibaig17', '_blank')}
           >
             <Github className="h-5 w-5 mr-2" />
             Visit GitHub Project

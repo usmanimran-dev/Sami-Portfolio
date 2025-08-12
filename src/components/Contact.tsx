@@ -9,7 +9,7 @@ const Contact = () => {
       title: "Schedule a Call",
       description: "Book a free 30-minute consultation",
       action: "Book Now",
-      href: "https://cal.com/muhammad-osman-rbpokc/30min",
+      href: "#",
       primary: true
     },
     {
@@ -17,7 +17,7 @@ const Contact = () => {
       title: "Email Me",
       description: "Get in touch directly",
       action: "Send Email",
-      href: "mailto:osmanmuhammad465@gmail.com",
+      href: "mailto:samibaig08@gmail.com",
       primary: false
     },
     {
@@ -25,7 +25,7 @@ const Contact = () => {
       title: "Quick Chat",
       description: "Let's discuss your project",
       action: "Start Chat",
-      href: "https://wa.me/923259283582",
+      href: "https://wa.me/12244278100",
       primary: false
     }
   ];
@@ -159,26 +159,21 @@ const Contact = () => {
                   Working with clients globally
                 </div>
                 <div className="text-sm text-muted-foreground">
-                  EST Timezone (UTC-5)
+                  Central Time (Chicago UTC-5/-6)
                 </div>
               </div>
             </Card>
 
-            {/* Languages */}
+            {/* Education */}
             <Card className="p-6 experience-card">
-              <h4 className="text-xl font-semibold mb-4">🗣️ Languages</h4>
-              <div className="space-y-2">
-                <div className="flex justify-between">
-                  <span>English</span>
-                  <span className="text-accent">Native</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Turkish</span>
-                  <span className="text-accent">Native</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Spanish</span>
-                  <span className="text-muted-foreground">Basic</span>
+              <h4 className="text-xl font-semibold mb-4 flex items-center gap-2">
+                🎓 Education
+              </h4>
+              <div className="space-y-4">
+                <div>
+                  <div className="font-medium">Northeastern Illinois University</div>
+                  <div className="text-sm text-muted-foreground">Bachelor's degree</div>
+                  <div className="text-xs text-muted-foreground">2018 - 2020</div>
                 </div>
               </div>
             </Card>

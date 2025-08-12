@@ -5,9 +5,9 @@ const Footer = () => {
 
   const socialLinks = [
     { icon: <Github className="h-5 w-5" />, href: "https://github.com/samibaig17", label: "GitHub" },
-    { icon: <Linkedin className="h-5 w-5" />, href: "https://www.linkedin.com/in/sami-baig-037aa0302/", label: "LinkedIn" },
+    { icon: <Linkedin className="h-5 w-5" />, href: "https://www.linkedin.com/in/mirza-sami-baig-96325572/", label: "LinkedIn" },
     { icon: <Twitter className="h-5 w-5" />, href: "#", label: "Twitter" },
-    { icon: <Mail className="h-5 w-5" />, href: "#", label: "Email" }
+    { icon: <Mail className="h-5 w-5" />, href: "mailto:samibaig08@gmail.com", label: "Email" }
   ];
 
   const quickLinks = [
@@ -31,11 +31,11 @@ const Footer = () => {
           {/* Brand Section */}
           <div className="md:col-span-2">
             <div className="text-2xl font-bold text-gradient-hero mb-4">
-              Usman.Dev
+              MSB
             </div>
             <p className="text-muted-foreground mb-6 max-w-md">
-              Full-Stack Builder specializing in Web3, AI & No-Code solutions. 
-              Building the future with modern technologies and innovative approaches.
+              AI/ML Specialist & Full-Stack Developer
+              Building intelligent systems with cutting-edge machine learning and modern web technologies.
             </p>
             <div className="flex space-x-4">
               {socialLinks.map((link) => (

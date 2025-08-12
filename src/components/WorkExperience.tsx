@@ -122,7 +122,7 @@ const WorkExperience = () => {
             size="lg"
             asChild
           >
-            <a href="https://docs.google.com/document/d/1uTQTi5FA9vgfic3AYAPCF8Y_DRASv8x2wmrKoowYHqA/edit?tab=t.0#heading=h.tm9q5ng275su" target="_blank" rel="noopener noreferrer">
+            <a href="#">
               Download Resume
             </a>
           </Button>

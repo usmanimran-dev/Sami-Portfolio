@@ -3,7 +3,7 @@ import { Heart, Coffee, Code, Rocket } from "lucide-react";
 
 const About = () => {
   const handleDownloadResume = () => {
-    window.open('https://docs.google.com/document/d/1uTQTi5FA9vgfic3AYAPCF8Y_DRASv8x2wmrKoowYHqA/edit?tab=t.0#heading=h.tm9q5ng275su', '_blank', 'noopener noreferrer');
+    window.open('#');
   };
 
   const handleSpeakingEngagements = () => {
@@ -16,34 +16,38 @@ const About = () => {
       });
     }
   };
-  const values = [
+  const certifications = [
     {
-      icon: <Code className="h-8 w-8" />,
-      title: "Clean Code",
-      description: "Writing maintainable, efficient code that stands the test of time"
+      title: "Learning ECMAScript 6+ (ES6+)",
+      icon: <Code className="h-6 w-6 text-blue-500" />
     },
     {
-      icon: <Rocket className="h-8 w-8" />,
-      title: "Innovation",
-      description: "Always exploring cutting-edge technologies and pushing boundaries"
+      title: "React.js Essential Training",
+      icon: <Code className="h-6 w-6 text-blue-400" />
     },
     {
-      icon: <Heart className="h-8 w-8" />,
-      title: "User-Centric",
-      description: "Building solutions that truly solve real-world problems"
+      title: "Programming Foundations: Secure Coding",
+      icon: <Code className="h-6 w-6 text-green-500" />
     },
     {
-      icon: <Coffee className="h-8 w-8" />,
-      title: "Collaboration",
-      description: "Working closely with teams to achieve extraordinary results"
+      title: "Java Programming",
+      icon: <Code className="h-6 w-6 text-orange-500" />
+    },
+    {
+      title: "Technical Support Fundamentals",
+      icon: <Code className="h-6 w-6 text-purple-500" />
+    },
+    {
+      title: "AirDev Bootcamp Participant",
+      icon: <Rocket className="h-6 w-6 text-pink-500" />
     }
   ];
 
   const stats = [
-    { number: "100+", label: "Projects Completed", emoji: "🚀" },
+    { number: "15+", label: "Projects Completed", emoji: "🚀" },
     { number: "5+", label: "Years Experience", emoji: "⏰" },
     { number: "15+", label: "Technologies", emoji: "⚡" },
-    { number: "12+", label: "Happy Clients", emoji: "😊" }
+    { number: "15+", label: "Happy Clients", emoji: "😊" }
   ];
 
   return (
@@ -54,24 +58,23 @@ const About = () => {
           <div className="space-y-8 fade-in-up">
             <div>
               <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-                👨‍💻 <span className="text-gradient-hero">Meet Usman</span>
+                👨‍💻 <span className="text-gradient-hero">Meet MSB</span>
               </h2>
               <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
                 <p>
-                  I'm a passionate full-stack developer with a deep fascination for emerging technologies. 
-                  My journey began with traditional web development, but I've evolved to specialize in 
-                  <span className="text-primary font-semibold"> Web3, AI integration, and no-code solutions</span>.
+                With 5 years of professional software development experience, I bring expert-level mastery of the Bubble.io platform, having built complex, scalable, and high-performance applications for diverse industries. My work spans advanced database structuring, custom API integrations, responsive UI/UX design, and end-to-end app architecture—pushing Bubble beyond its no-code limits.
+
+In addition to Bubble, I am a seasoned full-stack developer with expertise in Node.js, React.js, MongoDB, and AWS. I specialize in integrating advanced AI capabilities—including natural language processing, predictive analytics, and automation workflows—into Bubble apps, enabling data-driven, intelligent user experiences.
+
+My career includes impactful contributions to healthcare and identity verification systems, where precision, security, and scalability were paramount. I continue to take on challenging freelance Bubble projects and deliver solutions that exceed expectations.
+
+
+
+ 
+                  <span className="text-primary font-semibold"> AI integration, and no-code solutions</span>.
                 </p>
-                <p>
-                  What drives me is the ability to bridge the gap between complex technology and practical 
-                  business solutions. Whether it's building a Solana-based DeFi platform or rapidly 
-                  prototyping with Bubble.io, I focus on delivering value that makes a real impact.
-                </p>
-                <p>
-                  When I'm not coding, you'll find me exploring the latest developments in blockchain 
-                  technology, contributing to open-source projects, or speaking at tech conferences about 
-                  the future of decentralized applications.
-                </p>
+                
+
               </div>
             </div>
 
@@ -125,29 +128,26 @@ const About = () => {
           </div>
         </div>
 
-        {/* Values Section */}
+        {/* Certifications Section */}
         <div className="mt-20">
-          <h3 className="text-3xl font-bold text-center mb-12">
-            💎 <span className="text-gradient-primary">Core Values</span>
-          </h3>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {values.map((value, index) => (
-              <div
-                key={value.title}
-                className="experience-card p-6 text-center group"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className="text-primary mb-4 flex justify-center group-hover:scale-110 transition-transform duration-300">
-                  {value.icon}
-                </div>
-                <h4 className="text-xl font-semibold mb-3">{value.title}</h4>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  {value.description}
-                </p>
+            {/* Certifications */}
+            <div className="space-y-6">
+              <h3 className="text-2xl font-semibold">Certifications</h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {certifications.map((cert, index) => (
+                  <div
+                    key={cert.title}
+                    className="flex items-center space-x-3 p-3 rounded-lg bg-muted/50 hover:bg-muted transition-all"
+                    style={{ animationDelay: `${0.2 + index * 0.1}s` }}
+                  >
+                    <div className="flex-shrink-0">
+                      {cert.icon}
+                    </div>
+                    <span className="text-sm font-medium">{cert.title}</span>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
+            </div>
         </div>
 
         {/* Mission Statement */}
