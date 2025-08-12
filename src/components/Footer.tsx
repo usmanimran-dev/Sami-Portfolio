@@ -4,8 +4,8 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { icon: <Github className="h-5 w-5" />, href: "https://github.com/usmanimran-dev", label: "GitHub" },
-    { icon: <Linkedin className="h-5 w-5" />, href: "https://www.linkedin.com/in/muhammad-osman-037aa0302/", label: "LinkedIn" },
+    { icon: <Github className="h-5 w-5" />, href: "https://github.com/samibaig17", label: "GitHub" },
+    { icon: <Linkedin className="h-5 w-5" />, href: "https://www.linkedin.com/in/sami-baig-037aa0302/", label: "LinkedIn" },
     { icon: <Twitter className="h-5 w-5" />, href: "#", label: "Twitter" },
     { icon: <Mail className="h-5 w-5" />, href: "#", label: "Email" }
   ];
@@ -90,7 +90,7 @@ const Footer = () => {
         <div className="border-t border-border mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-muted-foreground mb-4 md:mb-0">
-              © {currentYear} Usman.Dev. All rights reserved.
+              © {currentYear} MSB. All rights reserved.
             </div>
             <div className="flex items-center text-muted-foreground">
               <span>Made with</span>

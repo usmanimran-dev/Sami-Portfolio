@@ -43,7 +43,7 @@ const About = () => {
     { number: "100+", label: "Projects Completed", emoji: "🚀" },
     { number: "5+", label: "Years Experience", emoji: "⏰" },
     { number: "15+", label: "Technologies", emoji: "⚡" },
-    { number: "50+", label: "Happy Clients", emoji: "😊" }
+    { number: "12+", label: "Happy Clients", emoji: "😊" }
   ];
 
   return (

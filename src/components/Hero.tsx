@@ -113,7 +113,7 @@ const Hero = () => {
           <div className={`hidden lg:block ${isVisible ? 'fade-in' : 'opacity-0'}`} style={{ animationDelay: '0.3s' }}>
             <div className="grid grid-cols-2 gap-6">
               <div className="project-card p-6 text-center">
-                <div className="text-3xl font-bold text-gradient-primary mb-2">50+</div>
+                <div className="text-3xl font-bold text-gradient-primary mb-2">12+</div>
                 <div className="text-sm text-muted-foreground">Projects Built</div>
               </div>
               <div className="project-card p-6 text-center">
